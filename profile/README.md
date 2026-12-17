@@ -36,3 +36,16 @@ Each repo has a library, a CLI and tests. The app uses the same engine, so a loc
 | [huntra-backtest](https://github.com/huntra-labs/huntra-backtest) | The engine: 4 rules, the 70/30 split, the luck bar, 5 checks, search and the report hash |
 | [huntra-proof](https://github.com/huntra-labs/huntra-proof) | The proof file: format, JSON schema, hash checks and EIP-191 signatures |
 | [huntra-verify](https://github.com/huntra-labs/huntra-verify) | Re-runs a proof on Lighter data and prints ok or not for each hash |
+
+## Check a report yourself
+
+```sh
+npm install github:huntra-labs/huntra-verify#v0.1.0
+npx huntra-verify --api --starter btc-trend --to 1797465600
+```
+
+1. The proof API runs the BTC trend starter on Lighter data up to 2026-12-17T00:00:00Z.
+2. [huntra-verify](https://github.com/huntra-labs/huntra-verify) loads the same data and runs the engine again.
+3. The Strategy, Market data and Report rows must be ok. For this run, the report hash is `0xbfd246bc9303dc82fb489306117779da923e063bce073f1d2f474311e8e0fd21`.
+
+All repos use the Apache-2.0 license.
