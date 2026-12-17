@@ -10,7 +10,7 @@ A backtest shows the past. It does not promise profit.
 
 ## Live today
 
-- Backtest studio on hourly Lighter candles and funding, with fees and slippage.
+- Backtest app on hourly Lighter candles and funding, with fees and slippage.
 - Seen and unseen data: the engine scores a strategy on the last 30% of the data, which the search did not use.
 - Attempt log and luck bar: more attempts make the bar higher.
 - Re-run and verify: anyone can run a report again and compare the hashes.
