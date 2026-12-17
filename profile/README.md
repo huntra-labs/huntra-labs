@@ -25,3 +25,14 @@ A backtest shows the past. It does not promise profit.
 - Live trading
 - ERC-8004 agent identity
 - MCP access
+
+## Open source
+
+Each repo has a library, a CLI and tests. The app uses the same engine, so a local run gives the same report hash as the server.
+
+| Repo | What it does |
+|---|---|
+| [huntra-lighter](https://github.com/huntra-labs/huntra-lighter) | Reads Lighter markets, hourly candles and funding, with a cache and the data hash |
+| [huntra-backtest](https://github.com/huntra-labs/huntra-backtest) | The engine: 4 rules, the 70/30 split, the luck bar, 5 checks, search and the report hash |
+| [huntra-proof](https://github.com/huntra-labs/huntra-proof) | The proof file: format, JSON schema, hash checks and EIP-191 signatures |
+| [huntra-verify](https://github.com/huntra-labs/huntra-verify) | Re-runs a proof on Lighter data and prints ok or not for each hash |
