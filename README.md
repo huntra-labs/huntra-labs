@@ -7,6 +7,7 @@ A backtest shows the past. It does not promise profit.
 - Website: https://www.huntra.app
 - App: https://dapp.huntra.app
 - Docs: https://docs.huntra.app
+- X: https://x.com/usehuntra
 
 ## Live today
 
